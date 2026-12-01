@@ -936,7 +936,7 @@
     },
     {
       "id": "UC2j7nXgmypoLwO2oraQNfiw",
-      "name": "_뷰티템",
+      "name": "_쇼츠템",
       "from": "연예인 인생템",
       "addedAt": "2026-08-09T07:18:33.696Z",
       "uploads": "UU2j7nXgmypoLwO2oraQNfiw"
@@ -4258,7 +4258,14 @@
       "from": "연예인 간식",
       "addedAt": "2026-11-28T20:09:47.272Z",
       "uploads": "UUwPIyrWuQir2K1GQzRTmNRw"
+    },
+    {
+      "id": "UC-OldTguSguK0v-d21Tmryw",
+      "name": "김수연의 우아한 노화",
+      "from": "연예인 영양제",
+      "addedAt": "2026-12-01T02:15:42.135Z",
+      "uploads": "UU-OldTguSguK0v-d21Tmryw"
     }
   ],
-  "_turn": 20
+  "_turn": 22
 }

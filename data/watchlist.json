@@ -354,13 +354,6 @@
       "uploads": "UUZVSqdf9XTgaCQo7fPRiAiA"
     },
     {
-      "id": "UCxb-tmarwq0Oyl79MT9Sv1w",
-      "name": "스타원픽",
-      "from": "연예인템",
-      "addedAt": "2026-08-08T19:00:13.634Z",
-      "uploads": "UUxb-tmarwq0Oyl79MT9Sv1w"
-    },
-    {
       "id": "UCev_FLjA2O6_o0C8NfmwTDw",
       "name": "모던룩북",
       "from": "연예인템",
@@ -4258,7 +4251,14 @@
       "from": "연예인 신발 추천",
       "addedAt": "2026-12-03T07:31:25.744Z",
       "uploads": "UU7RGK7qUWIhiTjssuRJV50g"
+    },
+    {
+      "id": "UCdhPMyKcc39qRvf6cZJmDzQ",
+      "name": "와코코 셀렉샵",
+      "from": "연예인 액세서리",
+      "addedAt": "2026-12-11T15:12:59.812Z",
+      "uploads": "UUdhPMyKcc39qRvf6cZJmDzQ"
     }
   ],
-  "_turn": 24
+  "_turn": 26
 }

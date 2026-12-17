@@ -894,7 +894,7 @@
     },
     {
       "id": "UCYCG5lUULO-cCdBLcW7HdcQ",
-      "name": "탐나버림",
+      "name": "경제알림",
       "from": "연예인 인생템",
       "addedAt": "2026-08-09T07:18:33.696Z",
       "uploads": "UUYCG5lUULO-cCdBLcW7HdcQ"
@@ -4258,7 +4258,14 @@
       "from": "연예인 가전제품",
       "addedAt": "2026-12-16T08:37:37.300Z",
       "uploads": "UUWul2SCJ5T-sEfKDxudwMXg"
+    },
+    {
+      "id": "UCNSVUwvx-l_qnAxtpvCj9_Q",
+      "name": "꿀픽이",
+      "from": "셀럽 추천",
+      "addedAt": "2026-12-17T05:57:27.874Z",
+      "uploads": "UUNSVUwvx-l_qnAxtpvCj9_Q"
     }
   ],
-  "_turn": 30
+  "_turn": 32
 }

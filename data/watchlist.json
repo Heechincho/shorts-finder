@@ -3848,7 +3848,7 @@
     },
     {
       "id": "UCu0IDf94dZrRnPy7VSDfdRQ",
-      "name": "셀럽스토리",
+      "name": "Ganzeit",
       "from": "셀럽 쇼핑",
       "addedAt": "2026-08-12T07:54:34.098Z",
       "uploads": "UUu0IDf94dZrRnPy7VSDfdRQ"
@@ -4258,7 +4258,14 @@
       "from": "셀럽 추천",
       "addedAt": "2026-12-17T05:57:27.874Z",
       "uploads": "UUNSVUwvx-l_qnAxtpvCj9_Q"
+    },
+    {
+      "id": "UCXdraDjRcuw5wL4417mtU2A",
+      "name": "똑똑셀럽",
+      "from": "아이돌 추천템",
+      "addedAt": "2026-12-18T22:02:47.892Z",
+      "uploads": "UUXdraDjRcuw5wL4417mtU2A"
     }
   ],
-  "_turn": 32
+  "_turn": 34
 }
